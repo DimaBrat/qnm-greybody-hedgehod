@@ -1,0 +1,70 @@
+Table 1. Quasinormal frequencies M w
+---------------------------------------------------------------------------------------------
+Field                         L=0 L_ext       L=0.5 L_ext       L=0.8 L_ext      L=0.95 L_ext
+---------------------------------------------------------------------------------------------
+Scalar (1,0)           0.29294-0.09766i  0.29564-0.09596i  0.30418-0.09010i  0.31199-0.08290i
+Scalar (2,0)           0.48364-0.09676i  0.48782-0.09514i  0.50157-0.08953i  0.51559-0.08245i
+Dirac (1,0)            0.18296-0.09698i  0.18479-0.09505i  0.19048-0.08851i  0.19486-0.08036i
+Dirac (2,0)            0.38004-0.09641i  0.38332-0.09475i  0.39418-0.08901i  0.40511-0.08172i
+Electromagnetic (1,0)  0.24826-0.09249i  0.25160-0.09098i  0.26227-0.08546i  0.27258-0.07779i
+Electromagnetic (2,0)  0.45760-0.09500i  0.46205-0.09341i  0.47677-0.08783i  0.49198-0.08056i
+
+Table 2. Error of the Volterra series truncated at order N
+----------------------------------------------------------
+L/L_ext                  Gamma    N=0    N=2    N=4    N=8
+----------------------------------------------------------
+0.5, Electromagnetic   0.44486  3e-02  3e-05  8e-08  8e-08
+0.5, Scalar            0.50300  2e-02  3e-05  3e-07  3e-07
+0.8, Electromagnetic   0.35430  1e-01  2e-03  4e-06  5e-08
+0.8, Scalar            0.43368  9e-02  3e-03  5e-06  3e-07
+0.95, Electromagnetic  0.25295  2e-01  2e-02  3e-04  3e-08
+0.95, Scalar           0.35499  2e-01  3e-02  3e-04  3e-07
+
+Table 3. Temperature and power relative to Schwarzschild
+-------------------------------------------------------
+                 L=0.5 L_ext  L=0.8 L_ext  L=0.95 L_ext
+-------------------------------------------------------
+T/T_S                  0.948        0.768         0.485
+Scalar                 0.795         0.32          0.04
+Dirac                  0.735          0.2       0.00768
+Electromagnetic        0.658        0.109        0.0011
+
+Table 4. Near-extremal exponents p in P ~ T^p
+-----------------------------------------------------------------------
+Field                Eq. (19)  0.99-0.997  0.999-0.9997  0.9999-0.99997
+-----------------------------------------------------------------------
+Scalar l=0               4.00        4.59          4.19            4.06
+Dirac l=1                6.30        7.15          6.54            6.37
+Electromagnetic l=1      8.40        9.53          8.72            8.49
+
+Other numbers
+-------------------------------------------------------------------
+Quantity                                                      Value
+-------------------------------------------------------------------
+x_e                                                         1.18924
+L_ext / M                                                   1.02369
+r_e / M                                                     1.21741
+M_e / L                                                     0.97686
+throat constant C                                            0.7574
+maximum of T L                                               0.0251
+  at M / L                                                    1.245
+photon sphere r / M, Schwarzschild                            3.000
+photon sphere r / M, extremal                                 2.528
+critical impact parameter / M, Schwarzschild                  5.196
+critical impact parameter / M, extremal                       4.805
+shift of Re w, |Im w| at 0.95 L_ext, scalar l=1 (%)     +6.5, -15.1
+cubic coefficients a, b of Eq. (14), scalar l=1        0.070, 0.137
+shift of Re w, |Im w| at 0.95 L_ext, dirac l=1 (%)      +6.5, -17.1
+cubic coefficients a, b of Eq. (14), dirac l=1         0.075, 0.158
+shift of Re w, |Im w| at 0.95 L_ext, em l=1 (%)         +9.8, -15.9
+cubic coefficients a, b of Eq. (14), em l=1            0.103, 0.128
+largest change of Gamma at 0.95 L_ext, scalar l=0              0.04
+largest change of Gamma at 0.95 L_ext, scalar l=1              0.17
+largest change of Gamma at 0.95 L_ext, dirac l=1               0.12
+largest change of Gamma at 0.95 L_ext, em l=1                  0.22
+error of the eikonal relation, l=2, L=0 L_ext        0.027 to 0.035
+error of the eikonal relation, l=2, L=0.95 L_ext     0.024 to 0.031
+M^2 P, neutrino, Schwarzschild                            8.183e-05
+M^2 P, photon, Schwarzschild                              3.364e-05
+maximum of the photon luminosity P L^2                      6.1e-06
+  at M / L                                                     1.73
